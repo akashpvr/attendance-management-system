@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body{
+display:flex;justify-content:center;align-items:center;
+height:100vh;background:linear-gradient(135deg,#667eea,#764ba2);
+font-family:Arial;
+}
+.box{background:white;padding:30px;border-radius:10px;text-align:center;}
+input{margin:10px;padding:10px;width:200px;}
+button{padding:10px;width:100%;background:blue;color:white;}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>Login</h2>
+<input id="u" placeholder="Username">
+<input id="p" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+
+<script>
+function login(){
+if(u.value==="admin" && p.value==="1234"){
+localStorage.setItem("login","yes");
+location="index.html";
+}else alert("Wrong");
+}
+</script>
+
+</body>
+</html>
